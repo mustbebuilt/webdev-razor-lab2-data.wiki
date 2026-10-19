@@ -198,4 +198,4 @@ Understanding when to use HTTP `GET` versus HTTP `POST` is vital when building w
 
 ---
 
-⬅️ Previous: [[08.-Data-Routing-and-Details]] &bull; [🏠 Wiki Home](Home) &bull; Next: [[08b.-HTTP-Methods-and-Routing]] ➡️
+⬅️ Previous: [[08.-Data-Routing-and-Details]] &bull; [🏠 Wiki Home](Home)

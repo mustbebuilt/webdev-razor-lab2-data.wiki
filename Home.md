@@ -1,6 +1,6 @@
 # Lab 2: Data & Databases in ASP.NET Core Razor Pages
 
-Welcome to the **Lab 2 Tutorial Wiki**! This module guides you through connecting an SQLite database to an ASP.NET Core Razor Pages application using Entity Framework Core (EF Core), creating models, querying data using LINQ, building parameterized detail routes, implementing dynamic search filters, and mastering HTTP request patterns.
+Welcome to the **Lab 2 Tutorial Wiki**! This module guides you through connecting an SQLite database to an ASP.NET Core Razor Pages application using Entity Framework Core (EF Core), creating models, querying data using LINQ, building parameterized detail routes, and implementing dynamic search filters.
 
 ---
 
@@ -13,7 +13,6 @@ By the end of this lab, you will be able to:
 - **Asynchronous LINQ Queries**: Query data using `ToListAsync()`, `FindAsync()`, and LINQ aggregate methods.
 - **Route Parameters**: Pass parameters between pages using `asp-route-id` and constrain route segments with `@page "{id:int}"`.
 - **Dynamic Search Filtering**: Implement search with HTTP GET forms, `[BindProperty(SupportsGet = true)]`, and deferred LINQ query execution (`IQueryable<T>`).
-- **HTTP Methods & PRG Pattern**: Understand GET vs POST, route parameters vs query strings, and prevent duplicate submissions with the **Post-Redirect-Get (PRG)** pattern and `[TempData]`.
 
 ---
 
@@ -43,7 +42,9 @@ Work through the following tutorials in sequence:
 | **07** | **[[07.-MSSQL-Database-Integration]]** | *(Alternative)* Connect to Microsoft SQL Server / Azure SQL / Docker using EF Core migrations. |
 | **08** | **[[08.-Data-Routing-and-Details]]** | Create details page (`Pages/Staff/Details.cshtml`), route template `@page "{id:int}"`, fetch record with `FindAsync(id)`. |
 | **08a** | **[[08a.-Searching-the-Data]]** | Search form (`method="get"`), `[BindProperty(SupportsGet = true)]`, dynamic `IQueryable<Staff>` LINQ filtering. |
-| **08b** | **[[08b.-HTTP-Methods-and-Routing]]** | Interactive demos: GET query strings, route params vs query strings, multiple route params, and POST / PRG pattern. |
+
+> 💡 **Looking for the HTTP Methods & Routing Demos?**  
+> Interactive demonstrations of HTTP GET query strings, route parameters, and the Post-Redirect-Get (PRG) pattern are available in the dedicated companion repository: [webdev-razor-http-methods](https://github.com/mustbebuilt/webdev-razor-http-methods).
 
 ---
 
