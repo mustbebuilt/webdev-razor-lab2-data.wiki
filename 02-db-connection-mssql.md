@@ -6,6 +6,38 @@ While SQLite is lightweight and file-based (making it great for rapid local prot
 
 Entity Framework Core (EF Core) allows you to target SQL Server with minimal code changes beyond changing the provider package and connection string. You can find the SQL script to create and seed the staff table in [resources/staff-mssql.sql](https://github.com/mustbebuilt/webdev-razor-lab2-data/blob/main/resources/staff-mssql.sql).
 
+```mermaid
+flowchart TD
+    subgraph App["ASP.NET Core Application (C#)"]
+        View["Razor Page View (Index.cshtml)"]
+        PageModel["PageModel (Index.cshtml.cs)"]
+        Entity["Entity Model (Staff.cs)"]
+    end
+
+    subgraph EFCore["Entity Framework Core (ORM Bridge)"]
+        DbContext["ApplicationDbContext & DbSet"]
+        Translator["LINQ-to-SQL Query Translator"]
+        Mapper["Object-Relational Mapping & Hydration"]
+        Provider["EF Core Database Provider (Microsoft.EntityFrameworkCore.SqlServer)"]
+    end
+
+    subgraph Database["Relational Database Engine"]
+        DB[("SQL Server / Azure SQL / Docker")]
+        Table["Staff Table (Columns & Rows)"]
+    end
+
+    PageModel -- "1. LINQ query: _context.Staff.ToListAsync()" --> DbContext
+    DbContext --> Translator
+    Translator -- "2. Generated T-SQL: SELECT ... FROM Staff" --> Provider
+    Provider -- "3. Execute SQL query over TCP" --> DB
+    DB --> Table
+    Table -- "4. Raw tabular rows" --> Provider
+    Provider --> Mapper
+    Mapper -- "5. Hydrate into List of Staff objects" --> PageModel
+    PageModel -- "6. Render Staff data into HTML" --> View
+    Entity -. "Defines class schema & column mappings" .-> Mapper
+```
+
 ---
 
 ## 1. Install the EF Core SQL Server NuGet Package

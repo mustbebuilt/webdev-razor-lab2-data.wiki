@@ -15,6 +15,50 @@ This guide demonstrates connecting an SQLite database (`Data/staff.db`) to an AS
 ### What is an ORM?
 An ORM acts as a translator between two different type systems: the object-oriented C# model representation and the relational database schema. EF Core automatically translates LINQ queries written in C# into SQL commands executed against the underlying database engine, returning query results back as C# objects.
 
+### Visualizing the EF Core Architecture
+
+The following diagram illustrates how Entity Framework Core acts as an intermediary (ORM bridge) between your C# application code and the SQLite database:
+
+```mermaid
+flowchart TD
+    subgraph App["ASP.NET Core Application (C#)"]
+        View["Razor Page View (Index.cshtml)"]
+        PageModel["PageModel (Index.cshtml.cs)"]
+        Entity["Entity Model (Staff.cs)"]
+    end
+
+    subgraph EFCore["Entity Framework Core (ORM Bridge)"]
+        DbContext["ApplicationDbContext & DbSet"]
+        Translator["LINQ-to-SQL Query Translator"]
+        Mapper["Object-Relational Mapping & Hydration"]
+        Provider["EF Core Database Provider (Microsoft.EntityFrameworkCore.Sqlite)"]
+    end
+
+    subgraph Database["Relational Database Engine"]
+        DB[("SQLite Database (Data/staff.db)")]
+        Table["staff Table (Columns & Rows)"]
+    end
+
+    PageModel -- "1. LINQ query: _context.Staff.ToListAsync()" --> DbContext
+    DbContext --> Translator
+    Translator -- "2. Generated SQL: SELECT ... FROM staff" --> Provider
+    Provider -- "3. Execute SQL query" --> DB
+    DB --> Table
+    Table -- "4. Raw tabular rows" --> Provider
+    Provider --> Mapper
+    Mapper -- "5. Hydrate into List of Staff objects" --> PageModel
+    PageModel -- "6. Render Staff data into HTML" --> View
+    Entity -. "Defines class schema & column mappings" .-> Mapper
+```
+
+### The EF Core Query Lifecycle
+1. **LINQ Query**: In `Index.cshtml.cs`, your code writes a strongly-typed LINQ query (e.g. `await _context.Staff.ToListAsync()`).
+2. **SQL Translation**: EF Core parses the LINQ expression and translates it into an equivalent SQL query (`SELECT staff_id, first_name, last_name, ... FROM staff`).
+3. **Execution**: The database provider (`Microsoft.EntityFrameworkCore.Sqlite`) passes the SQL statement to the SQLite database engine.
+4. **Data Retrieval**: SQLite executes the SQL query against `Data/staff.db` and returns raw relational rows and columns.
+5. **Object Hydration / Materialization**: EF Core instantiates `Staff` objects and maps each column value to the corresponding property defined in `Staff.cs`.
+6. **View Binding**: The `PageModel` passes the populated `List<Staff>` to the Razor Page view (`Index.cshtml`) for HTML table rendering.
+
 ---
 
 ## 2. Create & Seed the Local SQLite Database (`Data/staff.db`)

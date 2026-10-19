@@ -31,9 +31,7 @@ In your staff list table, use the `asp-route-id` Tag Helper on each row link to 
         <td>@member.JobTitle</td>
         <td>
             <!-- Option B: Action link column -->
-            <a asp-page="/Staff/Details" asp-route-id="@member.StaffId">Details</a> |
-            <a asp-page="/Staff/Edit" asp-route-id="@member.StaffId">Edit</a> |
-            <a asp-page="/Staff/Delete" asp-route-id="@member.StaffId">Delete</a>
+            <a asp-page="/Staff/Details" asp-route-id="@member.StaffId">Details</a>
         </td>
     </tr>
 }
@@ -94,7 +92,6 @@ At the top of the target Razor Page (`Pages/Staff/Details.cshtml`), define the `
 </dl>
 
 <div>
-    <a asp-page="/Staff/Edit" asp-route-id="@Model.Staff.StaffId">Edit Record</a> |
     <a asp-page="/Staff/Index">Back to Staff Directory</a>
 </div>
 ```
