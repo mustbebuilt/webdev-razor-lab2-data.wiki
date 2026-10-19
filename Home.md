@@ -38,10 +38,10 @@ Work through the following tutorials in sequence:
 
 | Step | Tutorial Page | Key Topics |
 |:---:|:---|:---|
-| **06** | **[[06.-SQLite-Database-Integration]]** | Install EF Core, seed `Data/staff.db`, create `Staff.cs` & `ApplicationDbContext.cs`, register DI, render staff table. |
-| **07** | **[[07.-MSSQL-Database-Integration]]** | *(Alternative)* Connect to Microsoft SQL Server / Azure SQL / Docker using EF Core migrations. |
-| **08** | **[[08.-Data-Routing-and-Details]]** | Create details page (`Pages/Staff/Details.cshtml`), route template `@page "{id:int}"`, fetch record with `FindAsync(id)`. |
-| **08a** | **[[08a.-Searching-the-Data]]** | Search form (`method="get"`), `[BindProperty(SupportsGet = true)]`, dynamic `IQueryable<Staff>` LINQ filtering. |
+| **01** | **[[01.-SQLite-Database-Integration]]** | Install EF Core, seed `Data/staff.db`, create `Staff.cs` & `ApplicationDbContext.cs`, register DI, render staff table. |
+| **02** | **[[02.-MSSQL-Database-Integration]]** | *(Alternative)* Connect to Microsoft SQL Server / Azure SQL / Docker using EF Core migrations. |
+| **03** | **[[03.-Data-Routing-and-Details]]** | Create details page (`Pages/Staff/Details.cshtml`), route template `@page "{id:int}"`, fetch record with `FindAsync(id)`. |
+| **04** | **[[04.-Searching-the-Data]]** | Search form (`method="get"`), `[BindProperty(SupportsGet = true)]`, dynamic `IQueryable<Staff>` LINQ filtering. |
 
 > 💡 **Looking for the HTTP Methods & Routing Demos?**  
 > Interactive demonstrations of HTTP GET query strings, route parameters, and the Post-Redirect-Get (PRG) pattern are available in the dedicated companion repository: [webdev-razor-http-methods](https://github.com/mustbebuilt/webdev-razor-http-methods).
@@ -56,4 +56,4 @@ The starter repository provides SQL scripts in the `resources/` folder:
 
 ---
 
-[➡️ Start Tutorial: Step 06 - SQLite Database Integration](06.-SQLite-Database-Integration)
+[➡️ Start Tutorial: Step 01 - SQLite Database Integration](01.-SQLite-Database-Integration)

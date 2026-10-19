@@ -271,4 +271,4 @@ public class IndexModel : PageModel
 
 ---
 
-⬅️ Previous: [[06.-SQLite-Database-Integration]] &bull; [🏠 Wiki Home](Home) &bull; Next: [[08.-Data-Routing-and-Details]] ➡️
+⬅️ Previous: [[01.-SQLite-Database-Integration]] &bull; [🏠 Wiki Home](Home) &bull; Next: [[03.-Data-Routing-and-Details]] ➡️

@@ -166,4 +166,4 @@ Razor Pages supports various route parameter options depending on your URL requi
 
 ---
 
-⬅️ Previous: [[06.-SQLite-Database-Integration]] &bull; [🏠 Wiki Home](Home) &bull; Next: [[08a.-Searching-the-Data]] ➡️
+⬅️ Previous: [[01.-SQLite-Database-Integration]] &bull; [🏠 Wiki Home](Home) &bull; Next: [[04.-Searching-the-Data]] ➡️

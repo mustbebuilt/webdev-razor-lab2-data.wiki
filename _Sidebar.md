@@ -3,10 +3,10 @@
 ---
 
 ### Database Tutorials
-1. **[[06.-SQLite-Database-Integration]]**
-2. **[[07.-MSSQL-Database-Integration]]**
-3. **[[08.-Data-Routing-and-Details]]**
-4. **[[08a.-Searching-the-Data]]**
+1. **[[01.-SQLite-Database-Integration]]**
+2. **[[02.-MSSQL-Database-Integration]]**
+3. **[[03.-Data-Routing-and-Details]]**
+4. **[[04.-Searching-the-Data]]**
 
 ---
 

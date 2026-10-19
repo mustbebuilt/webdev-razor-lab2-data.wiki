@@ -261,9 +261,9 @@ Display the queried data in the Razor view template using HTML and Razor express
 
 ## Alternative Database Option
 
-For connecting to Microsoft SQL Server instead of SQLite, see the [MSSQL Database Integration Guide](07.-MSSQL-Database-Integration).
+For connecting to Microsoft SQL Server instead of SQLite, see the [MSSQL Database Integration Guide](02.-MSSQL-Database-Integration).
 
 
 ---
 
-[🏠 Wiki Home](Home) &bull; Next: [[08.-Data-Routing-and-Details]] ➡️ &bull; Alternative: [[07.-MSSQL-Database-Integration]]
+[🏠 Wiki Home](Home) &bull; Next: [[03.-Data-Routing-and-Details]] ➡️ &bull; Alternative: [[02.-MSSQL-Database-Integration]]
