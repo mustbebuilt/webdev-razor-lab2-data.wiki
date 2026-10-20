@@ -1,10 +1,10 @@
 # Lab 2: Data & Databases in ASP.NET Core Razor Pages
 
-Welcome to the **Lab 2 Tutorial Wiki**! This module guides you through connecting an SQLite database to an ASP.NET Core Razor Pages application using Entity Framework Core (EF Core), creating models, querying data using LINQ, building parameterized detail routes, and implementing dynamic search filters.
+Welcome to the **Lab 2 Tutorial Wiki**! This lab guides you through connecting an SQLite database to an ASP.NET Core Razor Pages application using Entity Framework Core (EF Core), creating models, querying data using LINQ, building parameterized detail routes, and implementing dynamic search filters.
 
 ---
 
-## 🎯 Learning Objectives
+## Learning Objectives
 
 By the end of this lab, you will be able to:
 - **Object-Relational Mapping (ORM)**: Understand how EF Core acts as a bridge between C# strongly-typed objects and relational database tables.
@@ -16,25 +16,33 @@ By the end of this lab, you will be able to:
 
 ---
 
-## 🛠 Prerequisites & Starter Code
+## Prerequisites & Starter Code
 
 Before beginning, ensure you have:
-1. Completed **Lab 1** (Razor Pages setup, routing, layouts, expressions, and PageModel properties).
+1. Completed **Lab 1** (Razor Pages setup, routing, layouts, expressions and PageModel properties).
 2. **.NET 10 SDK** (or .NET 8.0+) installed on your machine.
-3. Visual Studio Code with the **C# Dev Kit** extension.
-4. Cloned the **Starter Repository**:
+3. Cloned the **Starter Repository**:
+
+Fork and clone this repo to your copy of Visual Studio Code.
+
+To run the application use:
 
 ```bash
-git clone https://github.com/mustbebuilt/webdev-razor-lab2-data.git
-cd webdev-razor-lab2-data
 dotnet run
 ```
 
+For a 'hot reload' you can alteratively use:
+
+```bash
+dotnet watch run
+```
+
+
 ---
 
-## 📖 Lab Tutorial Modules
+## Lab Tutorial 
 
-Work through the following tutorials in sequence:
+Follow through the lab guide (not MSSQL is provided as an alternative database choice)
 
 | Step | Tutorial Page | Key Topics |
 |:---:|:---|:---|
@@ -43,8 +51,6 @@ Work through the following tutorials in sequence:
 | **03** | **[[03.-Data-Routing-and-Details]]** | Create details page (`Pages/Staff/Details.cshtml`), route template `@page "{id:int}"`, fetch record with `FindAsync(id)`. |
 | **04** | **[[04.-Searching-the-Data]]** | Search form (`method="get"`), `[BindProperty(SupportsGet = true)]`, dynamic `IQueryable<Staff>` LINQ filtering. |
 
-> 💡 **Looking for the HTTP Methods & Routing Demos?**  
-> Interactive demonstrations of HTTP GET query strings, route parameters, and the Post-Redirect-Get (PRG) pattern are available in the dedicated companion repository: [webdev-razor-http-methods](https://github.com/mustbebuilt/webdev-razor-http-methods).
 
 ---
 
@@ -55,5 +61,8 @@ The starter repository provides SQL scripts in the `resources/` folder:
 - **`resources/staff-mssql.sql`**: Microsoft SQL Server schema and seed data.
 
 ---
+
+> **Looking for the HTTP Methods & Routing Demos?**  
+> Interactive demonstrations of HTTP GET query strings, route parameters, and the Post-Redirect-Get (PRG) pattern are available in the dedicated companion repository: [webdev-razor-http-methods](https://github.com/mustbebuilt/webdev-razor-http-methods).
 
 [➡️ Start Tutorial: Step 01 - SQLite Database Integration](01.-SQLite-Database-Integration)
