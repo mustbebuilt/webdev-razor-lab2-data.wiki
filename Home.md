@@ -46,10 +46,20 @@ Follow through the lab guide (not MSSQL is provided as an alternative database c
 
 | Step | Tutorial Page | Key Topics |
 |:---:|:---|:---|
-| **01** | **[[01.-SQLite-Database-Integration]]** | Install EF Core, seed `Data/staff.db`, create `Staff.cs` & `ApplicationDbContext.cs`, register DI, render staff table. |
-| **02** | **[[02.-MSSQL-Database-Integration]]** | *(Alternative)* Connect to Microsoft SQL Server / Azure SQL / Docker using EF Core migrations. |
-| **03** | **[[03.-Data-Routing-and-Details]]** | Create details page (`Pages/Staff/Details.cshtml`), route template `@page "{id:int}"`, fetch record with `FindAsync(id)`. |
-| **04** | **[[04.-Searching-the-Data]]** | Search form (`method="get"`), `[BindProperty(SupportsGet = true)]`, dynamic `IQueryable<Staff>` LINQ filtering. |
+| **01** | **[[01.-SQLite-Database-Integration]]** | Install EF Core, seed `Data/staff.db`, and overview of EF Core architecture. |
+| **02** | **[[02.-Data-Models]]** | Create strongly typed C# entity model `Staff.cs` with Data Annotations. |
+| **03** | **[[03.-Connecting-to-the-Database]]** | Create `ApplicationDbContext.cs`, configure connection strings, and register DI in `Program.cs`. |
+| **04** | **[[04.-Displaying-Data]]** | Inject `DbContext` into `PageModel`, query staff with LINQ, and render HTML tables in Razor. |
+| **05** | **[[05.-Data-Routing-and-Details]]** | Create details page (`Pages/Staff/Details.cshtml`), route template `@page "{id:int}"`, fetch record with `FindAsync(id)`. |
+| **06** | **[[06.-Searching-the-Data]]** | Search form (`method="get"`), `[BindProperty(SupportsGet = true)]`, dynamic `IQueryable<Staff>` LINQ filtering. |
+
+
+### Reference & Supplementary Guides
+
+| Topic | Guide | Description |
+|:---|:---|:---|
+| **LINQ for SQL Developers** | **[[91.-Linq-guide]]** | Overview of LINQ with SQL-to-LINQ equivalents for common `SELECT` queries, deferred execution, and cheat sheet. |
+| **MSSQL Database Integration** | **[[90.-MSSQL-Database-Integration]]** | Guide for configuring Microsoft SQL Server, Azure SQL, or Docker container alternatives. |
 
 
 ---
