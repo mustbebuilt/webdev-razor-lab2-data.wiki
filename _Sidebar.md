@@ -13,8 +13,9 @@
 ---
 
 ### Reference Guides
-- **[[91.-Linq-guide|LINQ Guide for SQL Developers]]**
-- **[[90.-MSSQL-Database-Integration|MSSQL Alternative Guide]]**
+
+- **[[90.-MSSQL-Database-Integration|90.-MSSQL-Database-Integration]]**
+- **[[91.-Linq-guide|91.-Linq-guide]]**
 
 ---
 
